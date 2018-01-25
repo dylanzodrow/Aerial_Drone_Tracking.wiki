@@ -1,4 +1,4 @@
-Aerial Drone Tracker: Requirements Document (v 1.0)
+Aerial Drone Tracker: Requirements Document (v 1.1)
 
 # 1.	Introduction
 ## 1.1 Purpose of Document
@@ -16,8 +16,7 @@ This section of the document lists specific requirements for the Aerial Drone Tr
 a.	Identify when a drone is near, locate the drone’s direction, and indicate to the user the direction the drone is located.   
 b.	Portable and durable enough to be used as a demonstration model.    
 c.	Accurate enough that the indicated direction is close to the actual direction of the drone.    
-d.	Operate independently after initiation by the user.   
-e.	Interesting enough to entertain a small crowd of people.   
+d.	Operate independently after initiation by the user.      
 ## 3.2 System Requirements   
 a.	Identify when a drone is operating within 100m under suitable test conditions.   
 b.	Accurately locate drone’s direction to within +/-2⁰ within range of operation.   
@@ -38,5 +37,5 @@ b.	Utilize a multi-channel A2D to digitize the audio signals.
 c.	Possess a user interface that indicates the direction of an aerial drone.   
 
 # 5.	Schedule   
-Current to-do list available here.   
-Gant chart available here.   
+Current to-do list available [here](https://github.com/dylanzodrow/Aerial_Drone_Tracking/projects/1).   
+Gantt chart available [here](https://github.com/dylanzodrow/Aerial_Drone_Tracking/wiki/Project-Schedule).   
