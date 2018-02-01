@@ -5,5 +5,4 @@ Here you will be able to find links to all project documents.
 
 
 ### Html Viwer
-https://github.com/GaryLazerFinz/DroneTracker/blob/master/Wavewatcher.html)  
-[WAV View](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/WAV%20Viewer.html)  
+[Wavview](http://htmlpreview.github.io/?https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/WAV%20Viewer.html)  
