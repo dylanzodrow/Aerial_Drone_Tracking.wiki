@@ -1,4 +1,4 @@
-Aerial Drone Tracker: Requirements Document (v 1.1)
+Aerial Drone Tracker: Requirements Document (v 1.2)
 
 # 1.	Introduction
 ## 1.1 Purpose of Document
@@ -18,13 +18,12 @@ b.	Portable and durable enough to be used as a demonstration model.
 c.	Accurate enough that the indicated direction is close to the actual direction of the drone.    
 d.	Operate independently after initiation by the user.      
 ## 3.2 System Requirements   
-a.	Identify when a drone is operating within 100m under suitable test conditions.   
-b.	Accurately locate drone’s direction to within +/-2⁰ within range of operation.   
-c.	Handle a Signal to Noise Ratio (SNR) of 60dB.   
-d.	Location must be refreshed in <1sec.   
-e.	Any error states must be resolved by a restart.   
-f.	Durable enough to be assemble/disassembled a minimum of 10 times.   
-g.	Entire system must weigh less than 20kg.   
+a.	Accurately locate drone’s direction to within +/-2⁰ within range of operation.      
+b.	Operable with a audio signal 20dB above noise floor.   
+c.	Location calculation should be as close to real time as possible, but no longer than 1sec.   
+d.	Any error states must be resolved by a restart.   
+e.	Durable enough to be assemble/disassembled a minimum of 10 times.   
+f.	Entire system must weigh less than 20kg.   
 ## 3.3 Interface Requirements   
 a.	Directional output must be visually intelligible to a person within 5m.   
 b.	Operable by a person with basic knowledge of the system.   
