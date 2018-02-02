@@ -3,4 +3,5 @@ Here is the spectrum of our drone. It is a mini drone sold by Drocon.
 If you are really interested click here...
 [FCC](https://fccid.io/2AG7S901H)  
 
+A spectrum captured with my tablet.
 ![Spectrum](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/DroneSpectrumTablet.png)
