@@ -3,4 +3,4 @@ Here you will be able to find links to all project documents.
 
 * [Requirements Document](https://github.com/dylanzodrow/Aerial_Drone_Tracking/wiki/Requirements-Document)
 * [Audio Test Plan](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Drone%20Recording%20Script.docx)
-
+* [Drone Tracker Design](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Capstone_Drone_Tracker_Design_V_1_0.pdf)
