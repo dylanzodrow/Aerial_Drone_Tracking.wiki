@@ -7,4 +7,4 @@ Here you will be able to find links to all project documents.
 * [Drone Audio FFT](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Audio/Drone_FFT_Spectrums.pdf)  
 * [Drone Audio FFT](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Audio/Drone_FFT_Spectrums.)  
 * [Drone Audio FFT](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Audio/Drone_FFT_Spectrums.jpg)  
-[Schematics, Bill of Materials, and Preview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/wiki/Schematics-and-Preview)  
+* [Schematics, Bill of Materials, and Preview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/wiki/Schematics-and-Preview)  
