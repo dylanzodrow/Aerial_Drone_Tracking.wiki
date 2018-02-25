@@ -8,9 +8,14 @@
 * 8x ICS 52000 Microphones
 * 8x 100 nF Capacitors
 * 2x 10 uF Capacitors
-* 1x 3.3 V Voltage Regulators
-* 24x LEDs
-* 2x 8 to 1 Multiplexers
-* 11x NPN Transistors
-* 3x 100 Ohm Resistors
-* 8x 1K Ohm Resistors
+* 1x 3.3 V Voltage Regulator
+* 24x LEDs LTQ39G OSRAM
+* 1x 3 to 8 Decoder SN74HC138N TI
+* 3x NPN Transistors (MMBT3904-FDICT-ND)
+* 8x PNP Transistors (MMBT3906TT1GOSCT-ND)
+* 3x 300 Ohm Resistors
+* 11x 50 Ohm Resistors
+* 2x 1K Ohm Resistors
+
+# DigiKey
+[DigiKey Cart](http://www.digikey.com/short/qpjnpw)
