@@ -12,10 +12,10 @@
 * 24x [LEDs (LTQ39G OSRAM)](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/LT%20Q39G.pdf)
 * 1x [3 to 8 Decoder (SN74HC138N TI)](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/sn74hc138.pdf)
 * 3x [NPN Transistors (MMBT3904-FDICT-ND)](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/MMBT3904.pdf)
-* 8x PNP Transistors (MMBT3906TT1GOSCT-ND)
+* 8x [PNP Transistors (MMBT3906TT1GOSCT-ND)](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/MMBT3906TT1-D.PDF)
 * 3x 300 Ohm Resistors
 * 11x 50 Ohm Resistors
 * 2x 1K Ohm Resistors
 
 # DigiKey
-[DigiKey Cart](http://www.digikey.com/short/qpjnpw)
+[DigiKey Cart](http://www.digikey.com/short/qpjn5c)
