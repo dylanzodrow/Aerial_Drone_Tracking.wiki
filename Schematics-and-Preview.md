@@ -2,8 +2,10 @@
 ![MicArray](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad2/MicArrayPreview.JPG)  
 # Here is how we may select which of the 24 LED's we would like to light with only 6 inputs. 
 ![LEDSchematic](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad2/LEDArrayPreview.JPG)
-# A preview of the final Micarray on PCB  
+# A preview of the final Micarray on PCB 
+Bottom     
 ![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad2/PCBPreview.JPG)
+Top  
 ![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad2/PCBPreviewBottom.JPG)
 # Bill of Materials
 * 8x [ICS 52000 Microphones](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/DS-000121-ICS-52000-v1.3.pdf)
@@ -14,4 +16,4 @@
 * 2x 1K Ohm Resistors
 
 # DigiKey
-[DigiKey Cart](http://www.digikey.com/short/qpjn5c)
+[DigiKey Cart](http://www.digikey.com/short/qphrcv)
