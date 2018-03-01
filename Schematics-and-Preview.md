@@ -6,7 +6,7 @@
 Bottom     
 ![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad2/PCBPreview.JPG)
 Top  
-![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad2/PCBPreviewBottom.JPG)
+![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad2/PCBPreviewBottom.JPG)  
 # Bill of Materials
 * 8x [ICS 52000 Microphones](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/DS-000121-ICS-52000-v1.3.pdf)
 * 8x [100 nF Capacitors](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/GRM033C80G104KE19-01.pdf)
