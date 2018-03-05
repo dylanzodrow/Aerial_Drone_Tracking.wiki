@@ -14,7 +14,7 @@ Top
 * 8x [100 nF Capacitors](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/GRM033C80G104KE19-01.pdf)
 * 24x [LEDs (LTQ39G OSRAM)](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/LT%20Q39G.pdf)
 * 1x [3 to 8 Decoder (SN74HC138N TI)](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/sn74hc138.pdf)
-* 3x 660 Ohm Resistors
+* 3x 100 Ohm Resistors
 * 2x 1K Ohm Resistors
 
 # DigiKey
