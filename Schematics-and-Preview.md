@@ -16,6 +16,9 @@ Top
 * 1x [3 to 8 Decoder (SN74HC138N TI)](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/sn74hc138.pdf)
 * 3x 100 Ohm Resistors
 * 2x 1K Ohm Resistors
+* 2× .1" pitch 2×8 headers
+* 1× .1" pitch 2×10 headers
+* 1× .1" pitch 2×6 headers
 
 # DigiKey
-[DigiKey Cart](http://www.digikey.com/short/qphrcv)
+[DigiKey Cart](http://www.digikey.com/short/qpfbzm)
