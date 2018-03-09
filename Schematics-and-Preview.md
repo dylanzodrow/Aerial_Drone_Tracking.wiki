@@ -4,10 +4,10 @@
 ![LEDSchematic](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad2/LEDArrayPreview.JPG)
 # A preview of the final Micarray on PCB  
 
-Bottom     
+Top  
 ![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad2/PCBPreview.JPG)  
 
-Top  
+Bottom  
 ![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad2/PCBPreviewBottom.JPG)  
 # Bill of Materials
 * 8x [ICS 52000 Microphones](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/DS-000121-ICS-52000-v1.3.pdf)
