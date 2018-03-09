@@ -12,6 +12,7 @@ Top
 # Bill of Materials
 * 8x [ICS 52000 Microphones](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/DS-000121-ICS-52000-v1.3.pdf)
 * 8x [100 nF Capacitors](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/GRM033C80G104KE19-01.pdf)
+* 1x 10uF Capacitor  
 * 24x [LEDs (LTQ39G OSRAM)](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/LT%20Q39G.pdf)
 * 1x [3 to 8 Decoder(SN74LVC138A-Q1](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/sn74lvc138a-q1.pdf)
 * 2x 1K Ohm Resistors
@@ -20,4 +21,4 @@ Top
 * 1× .1" pitch 2×6 headers
 
 # DigiKey
-[DigiKey Cart](http://www.digikey.com/short/qpf5q9)
+[DigiKey Cart](http://www.digikey.com/short/qpdh9r)
