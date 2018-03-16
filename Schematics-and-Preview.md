@@ -1,11 +1,11 @@
 # Here is the schematic for daisy chaining the ICS52000 Microphones  
 ![MicArray](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad3/MicArrayPreview.JPG)  
 # Here is how we may select which of the 24 LED's we would like to light with only 6 inputs. 
-![LEDSchematic](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad3/LEDArrayPreview.JPG)
+![LEDSchematic](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad4/LEDArrayPreview.JPG)
 # A preview of the final Micarray on PCB  
 
 Top  
-![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad3/PCBPreview.JPG)  
+![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad4/PCBPreview.JPG)  
 
 Bottom  
 ![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad3/PCBPreviewBottom.JPG)  
