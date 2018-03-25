@@ -28,4 +28,4 @@ BreakoutBoards
 * 1x 100k Ohm Resistor
 
 # DigiKey
-[DigiKey Cart](http://www.digikey.com/short/jpq3q5)
+[DigiKey Cart](http://www.digikey.com/short/jpq38f)
