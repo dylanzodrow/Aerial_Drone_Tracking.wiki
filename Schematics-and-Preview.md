@@ -6,11 +6,11 @@
 
 Top  
 ![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad5/PCBPreview.JPG)  
-![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad5/top3d.JPG)  
+![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad5/top3d.jpg)  
 
 Bottom  
 ![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad5/PCBPreviewBottom.JPG)  
-![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad5/bottom3d.JPG)  
+![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad5/bottom3d.jpg)  
 
 # Bill of Materials
 * 8x [ICS 52000 Microphones](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/DS-000121-ICS-52000-v1.3.pdf)
