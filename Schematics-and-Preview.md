@@ -24,4 +24,4 @@ Bottom
 * 1× .1" pitch 2×6 headers
 
 # DigiKey
-[DigiKey Cart](http://www.digikey.com/short/qpdh9r)
+[DigiKey Cart](http://www.digikey.com/short/jpq3cz)
