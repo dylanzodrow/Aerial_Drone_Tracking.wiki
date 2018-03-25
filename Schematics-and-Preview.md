@@ -25,6 +25,7 @@ BreakoutBoards
 * 2× .1" pitch 2×8 headers
 * 1× .1" pitch 2×10 headers
 * 1× .1" pitch 2×6 headers
+* 1x 100k Ohm Resistor
 
 # DigiKey
-[DigiKey Cart](http://www.digikey.com/short/jpq3cz)
+[DigiKey Cart](http://www.digikey.com/short/jpq3q5)
