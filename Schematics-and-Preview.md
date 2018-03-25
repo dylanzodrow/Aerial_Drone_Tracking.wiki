@@ -17,7 +17,7 @@ Bottom
 * 8x [100 nF Capacitors](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/GRM033C80G104KE19-01.pdf)
 * 1x 10uF Capacitor  
 * 24x [LEDs (LTQ39G OSRAM)](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/LT%20Q39G.pdf)
-* 1x [3 to 8 Decoder(SN74LVC138A-Q1](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/sn74lvc138a-q1.pdf)
+* 1x [3 to 8 Decoder(CD74AC138](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/cd74ac138.pdf)
 * 2x 1K Ohm Resistors
 * 2× .1" pitch 2×8 headers
 * 1× .1" pitch 2×10 headers
