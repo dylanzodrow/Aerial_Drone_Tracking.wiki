@@ -5,10 +5,13 @@
 # A preview of the final Micarray on PCB  
 
 Top  
-![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad4/PCBPreview.JPG)  
+![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad5/PCBPreview.JPG)  
+![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad5/top3d.JPG)  
 
 Bottom  
-![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad4/PCBPreviewBottom.JPG)  
+![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad5/PCBPreviewBottom.JPG)  
+![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad5/bottom3d.JPG)  
+
 # Bill of Materials
 * 8x [ICS 52000 Microphones](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/DS-000121-ICS-52000-v1.3.pdf)
 * 8x [100 nF Capacitors](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/PDFS/GRM033C80G104KE19-01.pdf)
