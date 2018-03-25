@@ -12,7 +12,7 @@ Bottom
 ![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad5/PCBPreviewBottom.JPG)  
 ![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad5/bottom3d.jpg)  
 BreakoutBoards
-![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad5/BreakoutMic.jpg)  
+![PCBPreview](https://github.com/dylanzodrow/Aerial_Drone_Tracking/blob/master/Kicad5/BreakoutMic.JPG)  
   
 
 # Bill of Materials
